@@ -1,0 +1,2 @@
+# Standard library only — nothing to install.
+# Requires Python 3.9 or newer.
